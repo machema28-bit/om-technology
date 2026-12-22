@@ -23,7 +23,7 @@ app.post('/api/quote',async(req,res)=>{
    <p>We are carefully assessing your requirements to ensure we recommend the best possible option for your needs and budget.</p>
    <p>Once your request has been carefully assessed, you will receive a personalised quote with images of the recommended options.</p>
    <p>We appreciate your patience and look forward to assisting you.</p><br>
-   <p>OM Technology Inc. | 0734882760 | Reliability Meets Innovation<br>Every step of the way...</p>`});
+   <p>OM Technology Inc. | 0734682760 | Reliability Meets Innovation<br>Every step of the way...</p>`});
   res.json({success:true});
  }catch(e){console.error(e);res.status(500).json({success:false,error:'Email failed. Check .env App Password'});}
 });
